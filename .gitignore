@@ -1,0 +1,72 @@
+# Python
+*.pyc
+*.pyo
+__pycache__/
+*.pyd
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# Django
+*.log
+*.pot
+*.pyc
+*.pyo
+*.sqlite3
+db.sqlite3
+/media/
+staticfiles/
+*.mo
+*.coverage
+coverage.xml
+htmlcov/
+.local/
+*.swp
+
+# Pytest
+.cache/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.DS_Store
+*.egg-info/
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
+
+# Backup files
+*.bak
+*.orig
+*.tmp
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Node / JS (if using frontend)
+node_modules/
+npm-debug.log
+yarn-error.log
